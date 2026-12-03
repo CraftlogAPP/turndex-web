@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://turndex.dexware.app/sitemap.xml
+Disallow: /
